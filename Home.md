@@ -1,1 +1,1 @@
-Welcome to the getopt wiki!
+See [Usage](https://github.com/christoh/getopt/wiki/Usage) how to use GetOpt.NET
